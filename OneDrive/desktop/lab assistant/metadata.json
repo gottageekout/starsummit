@@ -1,0 +1,6 @@
+{
+  "name": "Biotech Lab Assistant",
+  "description": "A centralized platform for biotech students to access lab protocols, track experiments, use scientific calculators, and collaborate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
